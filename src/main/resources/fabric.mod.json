@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mistclient",
+  "version": "${version}",
+  "name": "MIST CLIENT",
+  "description": "A minimalist monochrome PvP utility client.",
+  "authors": ["MIST"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.mist.client.MistClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
